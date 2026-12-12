@@ -7449,11 +7449,11 @@ function demoRows() {
 }
 
 /* ═══════════ 연금 리밸런싱 ═══════════
-   iontiger/pension-etf-rebalancer 를 PC 화면에 맞게 다시 만든 것.
+   sejongdental/pension-etf-rebalancer 를 PC 화면에 맞게 다시 만든 것.
    계산(Rebalance)은 원본 모듈을 그대로 쓰고, 가격(전일 종가)과 차트 데이터는
    원본 저장소가 매일 GitHub Pages 에 올리는 prices.json · history/{code}.json 을 읽는다.
    포트폴리오는 자산 데이터 파일의 "pension" 항목에 저장한다. */
-var RB_BASE = 'https://iontiger.github.io/pension-etf-rebalancer/';
+var RB_BASE = 'https://sejongdental.github.io/pension-etf-rebalancer/';
 var RB_LS_KEY = 'pension-etf-rebalancer-v1';   // 원래 리밸런서 페이지와 같은 키 (같은 사이트라 공유된다)
 var RB_DEFAULT_ITEMS = [['195920', 10], ['284430', 10], ['283580', 15], ['329200', 8], ['360200', 24], ['371160', 5], ['379810', 8], ['435420', 10], ['488500', 10]];
 var RB_COLORS = ['#2a78d6', '#1baf7a', '#eda100', '#9b5de5', '#e34948', '#00a0a8', '#f15bb5', '#8d6e3f', '#64748b', '#4a3aa7', '#84cc16', '#f97316'];

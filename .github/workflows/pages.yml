@@ -4,7 +4,7 @@
 # 스토캐스틱 매수/매도 신호 종목은 stoch.json 으로 (휴대폰 투자 탭 신호 카드 · PC 투자 정보 화면과 차트용 일봉, .github/scripts/stoch_screen.py).
 # 포트폴리오 투자 카드용 미국 ETF 종가 · 원/달러 환율은 portfolio.json 으로 (.github/scripts/portfolio.py).
 # 국내주식 카드용 코스피 · 코스닥 전 종목 매력도 평가는 kr/ 로 (.github/scripts/kr_eval.py).
-# → https://iontiger.github.io/asset/
+# → https://sejongdental.github.io/asset/
 # 처음 한 번: 저장소 Settings → Pages → Source 를 "GitHub Actions" 로 바꿔야 한다.
 name: Deploy to GitHub Pages
 
@@ -45,7 +45,7 @@ jobs:
           cp index.html sw.js manifest.webmanifest app-icon-192.png app-icon-512.png app-icon-180.png _site/
           # 탐험 탭의 자산마을 (index.html 이 가벼워지도록 따로 둔 파일, 탐험을 열 때만 받는다)
           cp village.html _site/
-          # 자산마을 3D 미니게임판 (자산 금액 없이 마을만) → https://iontiger.github.io/asset/3d/
+          # 자산마을 3D 미니게임판 (자산 금액 없이 마을만) → https://sejongdental.github.io/asset/3d/
           mkdir -p _site/3d && cp 3d/index.html _site/3d/
           # 실사 화질용 사진 무늬 · 하늘빛 (3d/assets/real, 출처는 CREDITS.md)
           cp -r 3d/assets _site/3d/

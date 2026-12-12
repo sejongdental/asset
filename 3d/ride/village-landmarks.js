@@ -1,4 +1,4 @@
-/* Reusable Three.js mesh models inspired by https://iontiger.github.io/asset/3d/. */
+/* Reusable Three.js mesh models inspired by https://sejongdental.github.io/asset/3d/. */
 (() => {
   const T=window.THREE;
     const materials=new Map();

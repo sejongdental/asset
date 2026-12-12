@@ -19,7 +19,7 @@ JavaScript가 윈도우 PC의 폴더에 `asset-data.json` 파일을 직접 만�
 | `.github/scripts/briefing.py` | 네이버페이 증권 AI 시황 브리핑의 최신 글을 `briefing.json` 으로 저장 (휴대폰 투자 탭의 카드 뉴스) |
 | `logos/` | 로고 이미지 폴더 — 웹 주소로 쓸 때 로고가 여기서 나온다 |
 
-## 웹 주소로 열기 — https://iontiger.github.io/asset/
+## 웹 주소로 열기 — https://sejongdental.github.io/asset/
 
 기본 브랜치에 푸시할 때마다 GitHub Actions가 `index.html` 과 아이콘(있으면 `logos/`,
 `logos.json` 도)을 GitHub Pages에 올립니다. **처음 한 번만** 저장소
@@ -441,7 +441,7 @@ JavaScript가 윈도우 PC의 폴더에 `asset-data.json` 파일을 직접 만�
 ### 연금 리밸런싱
 
 사이드바 탐험 아래(가로선 다음)의 **연금 리밸런싱** 메뉴(`6` 키)는
-[pension-etf-rebalancer](https://github.com/iontiger/pension-etf-rebalancer)를 넓은 PC 화면에 맞게 다시 만든 것입니다.
+[pension-etf-rebalancer](https://github.com/sejongdental/pension-etf-rebalancer)를 넓은 PC 화면에 맞게 다시 만든 것입니다.
 계산 방식(정적 리밸런싱 · 신규 투입 배분)은 원본과 같고, 가격(전일 종가)과 차트 데이터는
 원본 저장소가 매일 올리는 `prices.json` · `history/{종목코드}.json` 을 읽습니다 (인터넷 연결 필요).
 
@@ -455,7 +455,7 @@ JavaScript가 윈도우 PC의 폴더에 `asset-data.json` 파일을 직접 만�
 - 주기가 지나면 왼쪽 메뉴에 빨간 **!** 가 붙습니다 (살짝 맥박치듯 깜빡임).
 - **데모 모드**(데이터 폴더 연결 전)에서는 데모 포트폴리오가 나옵니다 — 3월에 3,000만원으로 시작해 매달 100만원씩 넣고 8월에 리밸런싱한 기록(실제 종가 기준)이라 총자산 추이 · 기록 · 계획을 바로 둘러볼 수 있습니다. 데모에서 반영한 것은 새로고침하면 사라지고, 원래 리밸런서 페이지의 기록도 건드리지 않습니다.
 - 포트폴리오는 데이터 파일의 `pension` 항목에 함께 저장됩니다 (종목 · 기록은 한 줄에 하나씩).
-  처음 열 때는 원래 리밸런서 페이지에서 쓰던 포트폴리오(같은 브라우저 · `iontiger.github.io`)를 그대로 가져오고,
+  처음 열 때는 원래 리밸런서 페이지에서 쓰던 포트폴리오(같은 브라우저 · `sejongdental.github.io`)를 그대로 가져오고,
   저장할 때마다 그쪽에도 똑같이 적어 두 페이지가 같은 값을 봅니다.
 
 ### 설정 (사이드바 ⚙)

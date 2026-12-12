@@ -1,6 +1,6 @@
 # 덴포토 치과 경쟁 (DentPhoto Clinic Wars)
 
-DentPhoto 마을 3D(`3d/`)의 **치과 경쟁 본부**에서 들어가는 턴제 전략 게임입니다. 따로 열어도 됩니다: https://iontiger.github.io/asset/civil/
+DentPhoto 마을 3D(`3d/`)의 **치과 경쟁 본부**에서 들어가는 턴제 전략 게임입니다. 따로 열어도 됩니다: https://sejongdental.github.io/asset/civil/
 
 덴포토 치과를 열고 지점을 늘려 동네 상권에서 경쟁 치과 2~4곳과 겨룹니다. 지도 크기로 경쟁 치과 수가 정해집니다(작게 2 · 보통 3 · 크게 4).
 

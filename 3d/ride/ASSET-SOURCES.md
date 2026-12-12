@@ -1,6 +1,6 @@
 # 마을 건물과 랜드마크
 
-참고 페이지: https://iontiger.github.io/asset/3d/ (2026-10-02 확인)
+참고 페이지: https://sejongdental.github.io/asset/3d/ (2026-10-02 확인)
 
 참고 페이지는 GLB/GLTF 다운로드 목록이 아니라 Three.js로 건물과 지형을 만드는 마을입니다. 해당 페이지에서 확인한 형태·색·이름을 바탕으로 이 게임용 모델을 `village-landmarks.js`에 구성했습니다. 원본 페이지의 전체 앱이나 자산 데이터, 계정 기능은 가져오지 않습니다.
 

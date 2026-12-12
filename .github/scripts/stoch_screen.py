@@ -142,7 +142,7 @@ def to_md(res):
     return "\n".join(lines)
 
 
-def holdings_md(today, site="https://iontiger.github.io/asset"):
+def holdings_md(today, site="https://sejongdental.github.io/asset"):
     """보유 종목 점검 (Secrets 가 없거나 보유 종목이 없으면 빈 문자열)"""
     url, key = os.environ.get("SB_URL", "").strip().rstrip("/"), os.environ.get("SB_KEY", "").strip()
     if not url or not key:

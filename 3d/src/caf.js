@@ -1,6 +1,6 @@
 /* ═══════ 덴포토 마을의 비밀 — 바닷가 선술집 (The Secret of DentPhoto Village) ═══════
    남쪽 해변 DentPhoto 선착장 옆, 사용자가 준 포스터 그림처럼 밤바다 항구 마을 분위기의 나무 선술집과 시계탑.
-   문 앞에 가면(또는 F · 미니게임판 버튼) 미니 게임 iontiger.github.io/Caf 를 전체 화면 iframe 으로 띄운다.
+   문 앞에 가면(또는 F · 미니게임판 버튼) 미니 게임 sejongdental.github.io/Caf 를 전체 화면 iframe 으로 띄운다.
    - 게임 중에는 마을 renderScene 을 건너뛰고(그리기 쉼), 키 입력은 iframe 이 받는다. 오른쪽 위 '마을로' 로 닫는다.
    - 게임 쪽에서 postMessage {dpCaf:'close'} 를 보내도 닫힌다.
    - 포스터 · 여는 화면 그림: assets/caf-poster.jpg · assets/caf-splash.jpg
@@ -8,7 +8,7 @@
 'use strict';
 (function(){
 const beep=(f,d=0,l=.1,w='triangle',v=.04)=>{try{if(playLoud())tone(f,d,l,w,v)}catch{}};
-const CAF_URL='https://iontiger.github.io/Caf/';
+const CAF_URL='https://sejongdental.github.io/Caf/';
 
 /* ═══ 1. 선착장 옆 선술집 ═══ */
 const G=(window.dpYacht&&window.dpYacht.GATE)||{x:20,z:250};
